@@ -1,4 +1,4 @@
-# coding
+# munchies
 
 [![DUB Package](https://img.shields.io/dub/v/teraflop.svg)](https://code.dlang.org/packages/teraflop)
 [![Teraflop CI](https://github.com/chances/kanboard/workflows/Teraflop%20CI/badge.svg?branch=master)](https://github.com/chances/kanboard/actions)
